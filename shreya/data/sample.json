@@ -1,0 +1,86 @@
+{
+  "classes": [
+    {
+      "id": "biol-1101",
+      "canvasId": 1911365,
+      "name": "Introduction to Biology A",
+      "code": "BIOL 1101",
+      "professor": "Staver Bezhani",
+      "schedule": "",
+      "location": "",
+      "color": "#2563eb",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "biol-2210",
+      "canvasId": 1908759,
+      "name": "Molecular Biology and Genetics",
+      "code": "BIOL 2210",
+      "professor": "Aman Husbands",
+      "schedule": "",
+      "location": "",
+      "color": "#059669",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "phys-1100",
+      "canvasId": 1911264,
+      "name": "Foundations of Data Science",
+      "code": "PHYS 1100",
+      "professor": "Daya Allon",
+      "schedule": "",
+      "location": "",
+      "color": "#be185d",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "sast-0010",
+      "canvasId": 1877794,
+      "name": "Musical Cultures of Modern India",
+      "code": "SAST 0010",
+      "professor": "Davesh Soneji",
+      "schedule": "",
+      "location": "",
+      "color": "#65a30d",
+      "semester": "Spring 2026"
+    }
+  ],
+  "clubs": [],
+  "projects": [],
+  "tests": [
+    {
+      "id": "test-237027d6",
+      "classId": "biol-1101",
+      "name": "Reading Quiz — March 16",
+      "date": "2026-03-16",
+      "time": "7:00 AM",
+      "location": "",
+      "topics": [],
+      "notes": "20 minutes, 5 questions on the day's readings. Collaboration allowed.",
+      "canvasId": 14218659
+    },
+    {
+      "id": "test-d1e97b4c",
+      "classId": "biol-1101",
+      "name": "Mid-Semester Course Feedback",
+      "date": "2026-03-17",
+      "time": "8:59 PM",
+      "location": "",
+      "topics": [],
+      "notes": "Voluntary survey — feedback to improve the course.",
+      "canvasId": 14218663
+    },
+    {
+      "id": "test-48afddbd",
+      "classId": "biol-1101",
+      "name": "Reading Quiz — March 18",
+      "date": "2026-03-18",
+      "time": "7:00 AM",
+      "location": "",
+      "topics": [],
+      "notes": "20 minutes, 5 questions on the day's readings.",
+      "canvasId": 14218667
+    }
+  ],
+  "submissions": []
+}
