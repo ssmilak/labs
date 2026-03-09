@@ -32,4 +32,5 @@ export const api = {
   upvoteSubmission: (id) => request(`/submissions/${id}/upvote`, { method: 'POST' }),
 
   syncCanvas: () => request('/sync', { method: 'POST' }),
+  resetDemo: () => request('/demo/reset', { method: 'POST' }),
 };

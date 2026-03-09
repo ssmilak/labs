@@ -1,0 +1,187 @@
+{
+  "classes": [
+    {
+      "id": "biol-1101",
+      "canvasId": 1911365,
+      "name": "Introduction to Biology A",
+      "code": "BIOL 1101",
+      "professor": "Staver Bezhani",
+      "schedule": "MWF 9:00–9:50 AM",
+      "location": "Leidy Labs 109",
+      "color": "#2563eb",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "biol-2210",
+      "canvasId": 1908759,
+      "name": "Molecular Biology and Genetics",
+      "code": "BIOL 2210",
+      "professor": "Aman Husbands",
+      "schedule": "TTh 1:30–3:00 PM",
+      "location": "Carolyn Lynch Lab 318",
+      "color": "#059669",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "phys-1100",
+      "canvasId": 1911264,
+      "name": "Foundations of Data Science",
+      "code": "PHYS 1100",
+      "professor": "Daya Allon",
+      "schedule": "MWF 11:00–11:50 AM",
+      "location": "David Rittenhouse Lab A5",
+      "color": "#be185d",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "sast-0010",
+      "canvasId": 1877794,
+      "name": "Musical Cultures of Modern India",
+      "code": "SAST 0010",
+      "professor": "Davesh Soneji",
+      "schedule": "TTh 10:15–11:45 AM",
+      "location": "Williams Hall 227",
+      "color": "#65a30d",
+      "semester": "Spring 2026"
+    }
+  ],
+  "clubs": [
+    {
+      "id": "club-bioclub",
+      "name": "Penn Biology Society",
+      "role": "Member",
+      "meetingDay": "Wednesdays",
+      "meetingTime": "6:00 PM",
+      "location": "Leidy Labs 200",
+      "description": "Weekly journal club and guest speaker series covering topics in biology and biotech."
+    },
+    {
+      "id": "club-dance",
+      "name": "Penn Naacho",
+      "role": "Choreographer",
+      "meetingDay": "Sundays & Tuesdays",
+      "meetingTime": "8:00 PM",
+      "location": "Houston Hall Dance Studio",
+      "description": "Competitive Bollywood-fusion dance team. Spring showcase rehearsals underway."
+    },
+    {
+      "id": "club-datasci",
+      "name": "Penn Data Science Club",
+      "role": "Project Lead",
+      "meetingDay": "Thursdays",
+      "meetingTime": "7:00 PM",
+      "location": "Towne Building 307",
+      "description": "Hands-on data science projects, workshops, and Kaggle competitions."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-genetics",
+      "name": "Gene Expression Analysis",
+      "classId": "biol-2210",
+      "description": "Analyze RNA-seq data from Arabidopsis thaliana to identify differentially expressed genes under drought stress.",
+      "status": "in-progress",
+      "dueDate": "2026-03-28"
+    },
+    {
+      "id": "proj-datasci",
+      "name": "Philly Housing Price Predictor",
+      "classId": "phys-1100",
+      "description": "Build a regression model predicting housing prices in Philadelphia using public datasets. Final deliverable: Jupyter notebook + presentation.",
+      "status": "in-progress",
+      "dueDate": "2026-04-10"
+    },
+    {
+      "id": "proj-music",
+      "name": "Raga Classification Essay",
+      "classId": "sast-0010",
+      "description": "Comparative essay on the evolution of Raga Yaman across Hindustani and Carnatic traditions, 2000 words.",
+      "status": "not-started",
+      "dueDate": "2026-03-20"
+    },
+    {
+      "id": "proj-labreport",
+      "name": "Osmosis Lab Report",
+      "classId": "biol-1101",
+      "description": "Write up results from the potato osmosis experiment. Include data tables, graphs, and error analysis.",
+      "status": "completed",
+      "dueDate": "2026-03-01"
+    }
+  ],
+  "tests": [
+    {
+      "id": "test-bio1-midterm",
+      "classId": "biol-1101",
+      "name": "Midterm Exam",
+      "date": "2026-03-18",
+      "time": "9:00 AM",
+      "location": "Leidy Labs 109",
+      "topics": ["Cell structure", "Mitosis & Meiosis", "Mendelian genetics", "DNA replication"],
+      "notes": "Covers chapters 4–9. Closed book, 75 minutes. Bring a pencil and calculator."
+    },
+    {
+      "id": "test-bio2-quiz",
+      "classId": "biol-2210",
+      "name": "Quiz 3 — Transcription & Translation",
+      "date": "2026-03-12",
+      "time": "1:30 PM",
+      "location": "Carolyn Lynch Lab 318",
+      "topics": ["mRNA processing", "Ribosomes", "tRNA charging", "Codon usage"],
+      "notes": "20 minutes at the start of class. One page of handwritten notes allowed."
+    },
+    {
+      "id": "test-datasci-midterm",
+      "classId": "phys-1100",
+      "name": "Midterm — Probability & Statistics",
+      "date": "2026-03-25",
+      "time": "11:00 AM",
+      "location": "David Rittenhouse Lab A5",
+      "topics": ["Bayes' theorem", "Distributions", "Hypothesis testing", "Linear regression"],
+      "notes": "Open notes, closed internet. 90 minutes."
+    },
+    {
+      "id": "test-sast-essay",
+      "classId": "sast-0010",
+      "name": "Listening Exam",
+      "date": "2026-04-02",
+      "time": "10:15 AM",
+      "location": "Williams Hall 227",
+      "topics": ["Raga identification", "Tala patterns", "Gharana styles"],
+      "notes": "Listen to 5 clips and identify raga, tala, and artist. Then short essay on one."
+    },
+    {
+      "id": "test-bio1-quiz",
+      "classId": "biol-1101",
+      "name": "Reading Quiz — March 16",
+      "date": "2026-03-16",
+      "time": "7:00 AM",
+      "location": "",
+      "topics": [],
+      "notes": "20 minutes, 5 questions on the day's readings. Collaboration allowed."
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-bio2-notes",
+      "testId": "test-bio2-quiz",
+      "title": "Transcription & Translation Study Guide",
+      "type": "study-guide",
+      "content": "Key concepts:\n\n1. **mRNA Processing**: 5' cap (7-methylguanosine), 3' poly-A tail, splicing of introns by spliceosome\n2. **Ribosomes**: 40S + 60S = 80S in eukaryotes. A-site, P-site, E-site\n3. **tRNA**: Aminoacyl-tRNA synthetases charge tRNAs. Wobble base pairing at 3rd codon position\n4. **Codon Usage**: Degeneracy of genetic code. Stop codons: UAA, UAG, UGA",
+      "author": "Shreya",
+      "date": "2026-03-10",
+      "upvotes": 3,
+      "fileUrl": null
+    },
+    {
+      "id": "sub-datasci-formulas",
+      "testId": "test-datasci-midterm",
+      "title": "Probability Cheat Sheet",
+      "type": "study-guide",
+      "content": "Bayes: P(A|B) = P(B|A)P(A) / P(B)\nVariance: Var(X) = E[X²] - (E[X])²\nNormal dist: 68-95-99.7 rule\nLinear regression: y = mx + b, minimize sum of squared residuals\nR²: proportion of variance explained",
+      "author": "Shreya",
+      "date": "2026-03-08",
+      "upvotes": 0,
+      "fileUrl": null
+    }
+  ]
+}

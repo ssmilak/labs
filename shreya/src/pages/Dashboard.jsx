@@ -37,7 +37,19 @@ export default function Dashboard() {
 
   return (
     <div>
-      <h2 className="text-2xl font-bold mb-1">Welcome back, Shreya</h2>
+      <div className="flex items-center justify-between mb-1">
+        <h2 className="text-2xl font-bold">Welcome back, Shreya</h2>
+        <button
+          onClick={async () => {
+            if (!confirm('Reset all data to demo mode? This will overwrite your current data.')) return;
+            await api.resetDemo();
+            window.location.reload();
+          }}
+          className="text-xs px-3 py-1.5 rounded-lg border border-gray-200 text-gray-500 hover:bg-gray-50 transition-colors"
+        >
+          Load Demo Data
+        </button>
+      </div>
       <p className="text-gray-500 mb-6">Here's what's coming up.</p>
 
       {/* Stats row */}

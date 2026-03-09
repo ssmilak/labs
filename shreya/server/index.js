@@ -7,6 +7,7 @@ import { dirname, join } from 'path';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = join(__dirname, '..', 'data', 'sample.json');
+const DEMO_FILE = join(__dirname, '..', 'data', 'demo.json');
 
 function loadData() {
   return JSON.parse(readFileSync(DATA_FILE, 'utf-8'));
@@ -146,6 +147,13 @@ app.post('/api/submissions/:id/upvote', (req, res) => {
   sub.upvotes += 1;
   saveData(data);
   res.json(sub);
+});
+
+// --- Demo Reset ---
+app.post('/api/demo/reset', (req, res) => {
+  const demo = JSON.parse(readFileSync(DEMO_FILE, 'utf-8'));
+  saveData(demo);
+  res.json({ success: true });
 });
 
 // --- Canvas Sync ---
